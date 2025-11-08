@@ -1,0 +1,12 @@
+# Virtual environment
+.venv/
+
+# Build artifacts
+src/ccwc.egg-info/
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE
+.idea/
+.vscode/
